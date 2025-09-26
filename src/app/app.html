@@ -1,0 +1,25 @@
+<h1>{{ counter$|async }}</h1>
+<button (click)="increment()">+</button>
+<button (click)="decrement()">-</button>
+<button (click)="reset()">reset</button>
+<button (click)="set()">set</button>
+
+<!--<ng-container *ngIf="usersReversed$ | async as usersReversed">-->
+
+<!--{{usersReversed}}-->
+<!--</ng-container>-->
+<!--<ng-container *ngIf="users$|async as users">-->
+
+<!--  <div *ngFor="let user of users">-->
+<!--    <h1>-->
+<!--      {{ user.id }}-->
+<!--      {{ user.name }}-->
+<!--    </h1>-->
+
+<!--  </div>-->
+<!--</ng-container>-->
+
+<!--<button (click)="addUser()">add User</button>-->
+
+
+<app-product-component/>

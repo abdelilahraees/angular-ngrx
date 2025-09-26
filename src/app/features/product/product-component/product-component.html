@@ -1,0 +1,33 @@
+<button type="button" (click)="addProduct()"  class="btn btn-info m-2">Add Product</button>
+<button type="button" (click)="updateProduct()"  class="btn btn-warning m-2">Update Product</button>
+
+<!--<ng-container class="container" *ngIf="products$| async as productList">-->
+  <table class="table container">
+    <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">First</th>
+      <th scope="col">Last</th>
+      <th scope="col">Action</th>
+    </tr>
+    </thead>
+    <tbody>
+    <div class="text-center" *ngIf="loading()">Chargement...</div>
+
+
+    <tr *ngFor="let product of products()">
+      <th scope="row">{{ product.productId }}</th>
+      <td>{{ product.productName }}</td>
+      <td>{{ product.productDescription }}</td>
+      <td>
+        <button type="button" class="btn btn-success m-2">Success</button>
+        <button (click)="deleteProduct(product.productId)" type="button" class="btn btn-danger  ">Delete</button>
+      </td>
+    </tr>
+    </tbody>
+
+  </table>
+
+<!--</ng-container>-->
+
+
